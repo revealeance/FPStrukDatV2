@@ -1,4 +1,4 @@
-# Proyek FP StrukDat Pak Arta — Aplikasi Navigasi Multi Lokasi (Area ITS & Sekitarnya)
+# Proyek FP StrukDat Pak Arta — Aplikasi Navigasi Antar Lokasi (Area ITS & Sekitarnya)
 
 - **Nama:** Nandana Moriel B.M.M.
 - **NRP:** 5024251031
