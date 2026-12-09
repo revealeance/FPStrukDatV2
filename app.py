@@ -71,11 +71,11 @@ def buat_peta(
     detail_ruas=None,
     mode_aktif=None,
 ):
-    # center peta di sekitar ITS, pakai positron biar garis rute kelihatan jelas
+    # center peta di sekitar ITS, janlup kita ganti openstreetmap karena positron ga bisa
     peta = folium.Map(
         location=[-7.2825, 112.7940],
         zoom_start=15,
-        tiles="CartoDB positron",
+        tiles="OpenStreetMap",
     )
 
     # gambar semua edge graph dasar (abu-abu putus-putus)
@@ -145,7 +145,7 @@ if len(daftar_tujuan) == 0:
     st_folium(peta, use_container_width=True, height=540, returned_objects=[])
 else:
     if len(daftar_tujuan) == 1:
-        st.warning("Tips: Pilih lebih dari 1 titik tujuan agar fitur multi-tujuan dan algoritma Greedy lebih terlihat.")
+        st.warning(" ")
 
     if mode == "Sesuai Urutan":
         urutan, detail_ruas, total_jarak = rute_sesuai_urutan(graph, titik_awal, daftar_tujuan)
