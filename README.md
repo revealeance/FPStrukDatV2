@@ -20,3 +20,6 @@ Aplikasi navigasi multi-tujuan berbasis web menggunakan Python, Streamlit, dan F
 
 ## DEMO
 https://github.com/user-attachments/assets/8b335d52-6790-49bc-a737-48dc960b5e6e
+
+## LINK STREAMLIT
+https://fpstrukdatv2-hdffskbhgugxux2xmlgtih.streamlit.app/
