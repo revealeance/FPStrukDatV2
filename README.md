@@ -1,3 +1,5 @@
+
+
 # Proyek FP StrukDat Pak Arta — Aplikasi Navigasi Antar Lokasi (Area ITS & Sekitarnya)
 
 - **Nama:** Nandana Moriel B.M.M.
@@ -15,3 +17,6 @@ Aplikasi navigasi multi-tujuan berbasis web menggunakan Python, Streamlit, dan F
 - **Graph (`graph_data.py`):** Lokasi direpresentasikan sebagai *node* dan jalan penghubungnya sebagai *edge* berbobot jarak (km) menggunakan *adjacency list*.
 - **Dijkstra (`algorithms.py`):** Mencari jalur terpendek antara dua titik di dalam graph menggunakan *priority queue* (`heapq`) dan `visited` set.
 - **Greedy Algorithm (`algorithms.py`):** Pada setiap langkah, menghitung jarak Dijkstra dari posisi saat ini ke semua tujuan yang belum dikunjungi, lalu langsung memilih tujuan terdekat (*nearest neighbor*).
+
+## DEMO
+https://github.com/user-attachments/assets/8b335d52-6790-49bc-a737-48dc960b5e6e
